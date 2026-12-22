@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Мёд с пасеки Гамзата, Сочи</title>
+<meta name="description" content="Мёд в баночках-мишках с пасеки Гамзата Гусейнова в Сочи: пять сортов, подарочные наборы, чай, пыльца и кремы. Отправка Почтой России.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/logo.webp">
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Nunito:wght@800;900&display=swap" rel="stylesheet">
+<style>
+:root{--honey:#ffc62e;--pale:#fff3cf;--ink:#2b1608;--soft:#6a4f3b;--green:#12503a;--red:#c9291c;--line:#ecdcb4;--kraft:#c9985f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:#fff;color:var(--ink);font:18px/1.5 "Golos Text",Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Nunito,"Arial Rounded MT Bold",Arial,sans-serif;font-weight:900;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.4vw,66px)}h2{font-size:clamp(30px,4vw,46px)}h3{font-size:23px}
+p{margin:0}a{color:inherit}
+.w{max-width:1200px;margin:auto;padding-inline:20px}
+section{padding-block:clamp(48px,6vw,84px)}
+.lead{color:var(--soft);max-width:640px;margin-top:12px}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:10px 24px;border:0;border-radius:14px;background:var(--green);color:#fff;font-weight:700;text-decoration:none;text-align:center}
+.btn:hover{background:#0c3c2b}.btn.alt{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.btn.alt:hover{background:var(--pale)}
+.btn[disabled]{background:#d9d2c5;color:#6d6357;cursor:default}
+/* шапка */
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:22px;min-height:72px}
+.logo{display:flex;align-items:center;gap:10px;font:900 20px/1.05 Nunito,Arial,sans-serif;text-decoration:none}.logo img{width:54px}
+nav{display:flex;gap:22px;margin-left:auto}nav a{text-decoration:none;font-weight:500}nav a:hover{text-decoration:underline}
+.tel{font-weight:700;text-decoration:none;white-space:nowrap}
+#cartBtn{min-height:48px;padding:8px 18px;white-space:nowrap}
+/* первый экран */
+.hero{background:var(--honey);padding-block:clamp(32px,4vw,56px) 0;overflow:hidden}
+.hero .t{display:grid;grid-template-columns:1.25fr 1fr;gap:20px 48px;align-items:end}
+.hero p{font-size:20px;max-width:480px}
+.hero .a{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.row5{display:grid;grid-template-columns:repeat(5,1fr);align-items:end;margin-top:36px;position:relative;padding-inline:max(10px,calc((100vw - 1160px)/2))}
+.row5::after{content:"";position:absolute;inset:auto 0 0;height:64px;background:#8c5a2b;border-top:9px solid #a9713a;z-index:0}
+.row5 a{position:relative;z-index:1;text-align:center;text-decoration:none;color:#fff;font-weight:600;padding-bottom:13px}
+.row5 img{margin:0 auto 15px;height:clamp(120px,24vw,310px);width:auto;object-fit:contain}
+.row5 a:nth-child(even) img{height:clamp(98px,19vw,240px)}
+.row5 a:hover img{transform:translateY(-6px)}.row5 img{transition:transform .2s}
+/* наборы */
+.sets{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:32px}
+.set{display:flex;flex-direction:column;border-radius:22px;background:var(--pale);overflow:hidden}
+.box{height:310px;position:relative;display:flex;align-items:flex-end;justify-content:center;padding:0 24px 62px;overflow:hidden}
+.box img{width:auto;margin-inline:-7px;position:relative}
+.box::after{content:"";position:absolute;left:18px;right:18px;bottom:0;height:88px;background:linear-gradient(90deg,transparent calc(50% - 13px),var(--red) 0 calc(50% + 13px),transparent 0),linear-gradient(#d6a76e,var(--kraft));border-radius:5px 5px 0 0;border-top:5px solid #b5824a}
+.box.no{padding-bottom:0}.box.no::after{display:none}
+.set .b{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1;gap:10px;background:var(--pale);position:relative}
+.set ul{margin:0;padding-left:20px;color:var(--soft);font-size:16.5px}
+.who{position:absolute;top:14px;left:14px;z-index:2;background:#fff;border-radius:9px;padding:4px 11px;font-size:15px;font-weight:600}
+.pay{margin-top:auto;padding-top:8px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.price{font:900 28px/1 Nunito,Arial,sans-serif;white-space:nowrap}.old{font:500 17px "Golos Text",Arial;color:var(--soft);margin-left:6px}
+.note{margin-top:20px;color:var(--soft);font-size:16.5px}
+/* собери сам */
+.make{background:var(--green);color:#fff}.make .lead{color:#cfe3d9}
+.mk{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;margin-top:30px;align-items:center}
+.seg{display:flex;gap:10px;margin-bottom:18px}
+.seg button,.sz button{border:2px solid var(--line);background:#fff;color:var(--ink);border-radius:12px;min-height:48px;padding:6px 14px;font-weight:600}
+.seg [aria-pressed=true],.sz [aria-pressed=true]{border-color:var(--ink);background:var(--honey)}
+.pick{display:grid;gap:9px}
+.pick button{display:grid;grid-template-columns:18px 1fr auto auto;gap:12px;align-items:center;width:100%;min-height:56px;border:0;border-radius:13px;background:#fff;color:var(--ink);padding:6px 16px;text-align:left;font-weight:600}
+.pick button:hover:not(:disabled){background:var(--pale)}.pick button:disabled{opacity:.6;cursor:default}
+.pick i{width:18px;height:18px;border-radius:50%}.pick b{font-size:26px;line-height:1;color:var(--green)}
+.slots{display:flex;justify-content:center;align-items:flex-end;height:264px;padding:0 20px 62px;position:relative}
+.slots::after{content:"";position:absolute;inset:auto 0 0;height:104px;border-radius:7px;border-top:6px solid #b5824a;background:linear-gradient(90deg,transparent calc(50% - 15px),var(--red) 0 calc(50% + 15px),transparent 0),linear-gradient(#d6a76e,var(--kraft));pointer-events:none}
+.slots button{border:0;background:none;padding:0;flex:0 1 112px;height:186px;display:flex;align-items:flex-end;justify-content:center}
+.slots img{height:186px;width:auto;object-fit:contain}
+.slots span{width:78%;height:150px;border:3px dashed #6fa48e;border-radius:40px 40px 0 0;border-bottom:0}
+.sum{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-top:20px}
+.make .btn{background:var(--honey);color:var(--ink)}.make .btn[disabled]{background:#3d705e;color:#d5e5dd}
+/* мёд */
+.honey{display:grid;gap:18px;margin-top:32px}
+.h{display:grid;grid-template-columns:200px 1fr auto;gap:28px;align-items:center;border:1px solid var(--line);border-radius:22px;padding:18px 26px 18px 18px}
+.h .ph{height:190px;border-radius:15px;display:flex;align-items:flex-end;justify-content:center;padding:12px;background:var(--pale)}
+.h .ph img{height:100%;width:auto;object-fit:contain}
+.h p{color:var(--soft);margin:6px 0 14px}
+.sz{display:flex;flex-wrap:wrap;gap:8px}
+.h .r{display:grid;gap:14px;justify-items:end}
+/* остальное */
+.more{background:var(--pale)}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.tabs button{border:0;background:#fff;border-radius:12px;min-height:48px;padding:8px 18px;font-weight:600}.tabs [aria-pressed=true]{background:var(--ink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:24px}
+.c{background:#fff;border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.c .ph{height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:8px}.c .ph img{max-height:100%;width:auto;max-width:90%}
+.c .none{color:var(--soft);font-size:15px;border:2px dashed var(--line);border-radius:12px;width:100%;height:100%;display:grid;place-items:center}
+.c h3{font-size:19px;line-height:1.2}.c p{font-size:16px;color:var(--soft)}
+.c .pay .price{font-size:24px}.c .btn{min-height:48px;padding:8px 16px}
+/* пасека */
+.farm{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:center}
+.pics{display:grid;grid-template-columns:1fr 1.25fr;gap:14px}.pics img{height:400px;width:100%;object-fit:cover;border-radius:20px}
+.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px;padding-top:32px;border-top:1px solid var(--line)}
+blockquote{margin:0;font-size:19px}cite{display:block;font-style:normal;color:var(--soft);font-size:16px;margin-top:8px}
+.how{background:var(--honey)}
+.how ol{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.how li b{display:block;font:900 21px/1.2 Nunito,Arial;margin-bottom:6px}
+footer{background:var(--ink);color:#fff;padding-block:44px 100px}footer .w{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+footer .big{font:900 28px Nunito,Arial;text-decoration:none;white-space:nowrap}footer small{color:#d2bfae;font-size:15px}
+footer p+p{margin-top:8px}
+/* корзина */
+dialog{border:0;padding:0;margin:0 0 0 auto;width:min(520px,100vw);max-width:none;height:100dvh;max-height:none;background:#fff;color:var(--ink)}
+dialog::backdrop{background:rgba(43,22,8,.55)}
+.ct{padding:20px 22px 40px;display:grid;gap:18px}
+.top{display:flex;justify-content:space-between;align-items:center}.x{border:0;background:var(--pale);border-radius:12px;min-height:46px;padding:0 16px;font-weight:600}
+.li{display:grid;grid-template-columns:1fr auto;gap:6px 12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.li small{color:var(--soft);display:block;font-size:15px}
+.q{display:flex;align-items:center;gap:4px}.q button{width:44px;height:44px;border:0;border-radius:11px;background:var(--pale);font-size:24px;line-height:1}.q b{min-width:30px;text-align:center}
+.li strong{text-align:right;white-space:nowrap}
+.gift{background:var(--pale);border-radius:16px;padding:16px}
+.bar{height:12px;border-radius:9px;background:#fff;margin-top:10px;overflow:hidden}.bar i{display:block;height:100%;background:var(--green);border-radius:9px;transition:width .3s}
+.up{display:grid;gap:8px}.up button{display:grid;grid-template-columns:48px 1fr auto;gap:12px;align-items:center;text-align:left;border:1px solid var(--line);background:#fff;border-radius:14px;padding:8px 14px 8px 8px;min-height:64px}
+.up img{height:48px;width:48px;object-fit:contain}.up b{color:var(--green);white-space:nowrap}
+.tot{display:flex;justify-content:space-between;align-items:baseline}
+label{display:grid;gap:5px;font-weight:600;font-size:16.5px}
+input,textarea,select{width:100%;min-height:52px;border:2px solid #cdbb94;border-radius:12px;padding:10px 14px;background:#fff;font-size:18px}
+form{display:grid;gap:14px}.err{color:var(--red);font-weight:600}
+pre{white-space:pre-wrap;font:16px/1.45 "Golos Text",Arial;background:var(--pale);border-radius:14px;padding:16px;margin:0;overflow-wrap:anywhere}
+.fab{display:none}
+[hidden]{display:none!important}
+@media(max-width:1000px){nav{display:none}.tel{margin-left:auto}.sets{grid-template-columns:1fr 1fr}.grid{grid-template-columns:repeat(3,1fr)}.farm,.mk{grid-template-columns:1fr;gap:30px}.mk>div:last-child{order:-1}.h{grid-template-columns:150px 1fr;gap:18px}.h .r{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center}.how ol{grid-template-columns:1fr 1fr}}
+@media(max-width:680px){header .w{min-height:64px;gap:10px;padding-inline:14px}.logo span{display:none}.hero .t{grid-template-columns:1fr}.hero .a .btn{width:100%}
+.row5{padding-inline:4px;margin-top:26px}.row5 a{font-size:13.5px;line-height:1.15;padding-bottom:12px}.row5 img{height:112px;max-width:100%}.row5 a:nth-child(even) img{height:92px}.row5::after{height:58px}
+.sets,.rev,footer .w{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr;gap:12px}.c{padding:13px}.c .ph{height:130px}.c .pay{display:grid;gap:10px}.c .btn{width:100%}
+.h{padding:14px;grid-template-columns:92px 1fr;align-items:start}.h .ph{height:128px;padding:8px}.h .sz{grid-column:1/-1}.sz button{flex:1 1 40%}.h .d{display:contents}.h .txt{grid-column:2}.h p{margin-bottom:0}
+.slots{padding-inline:6px}.slots button{height:150px}.slots img{height:auto;max-height:150px;max-width:100%}.slots span{height:120px}.make .btn{width:100%}
+.pics img{height:270px}.how ol{grid-template-columns:1fr}
+.fab{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:15;box-shadow:0 6px 24px rgba(43,22,8,.35)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a class="logo" href="#top"><img src="img/logo.webp" alt="Гамзат Сочи"><span>Пасека Гамзата<br>в Сочи</span></a>
+<nav><a href="#sets">Подарки</a><a href="#honey">Мёд</a><a href="#more">Чай, пыльца, кремы</a><a href="#how">Доставка</a></nav>
+<a class="tel" href="tel:+79184099955">8 918 409-99-55</a>
+<button class="btn" id="cartBtn">Корзина</button>
+</div></header>
+<main id="top">
+<section class="hero">
+<div class="w t"><h1>Мёд в мишках с&nbsp;пасеки в&nbsp;Сочи</h1>
+<div><p>Пять сортов от пчеловода Гамзата Гусейнова. Соберём в подарочную коробку, подпишем открытку и отправим почтой.</p>
+<div class="a"><a class="btn" href="#sets">Выбрать подарок</a><a class="btn alt" href="#honey">Мёд для дома</a></div></div></div>
+<div class="row5" id="row5"></div>
+</section>
+<section id="sets"><div class="w"><h2>Готовые подарки</h2>
+<p class="lead">Уже подобраны и упакованы. Внутри коробки открытка: напишите свои слова при заказе.</p>
+<div class="sets" id="setsG"></div>
+<p class="note">Коробка, лента и открытка стоят 190 ₽ и уже входят в цену подарочных наборов.</p></div></section>
+<section class="make" id="make"><div class="w"><h2>Соберите свою семью мишек</h2>
+<p class="lead">Выберите коробку и нажимайте на сорта. Мишки по 150 г встанут на свои места.</p>
+<div class="mk"><div><div class="seg" id="seg"></div><div class="pick" id="pick"></div></div>
+<div><div class="slots" id="slots"></div><div class="sum"><span id="mkTxt" aria-live="polite"></span><button class="btn" id="mkAdd"></button></div></div></div></div></section>
+<section id="honey"><div class="w"><h2>Мёд для дома</h2><p class="lead">Нажмите на вес, чтобы увидеть цену.</p><div class="honey" id="honeyG"></div></div></section>
+<section class="more" id="more"><div class="w"><h2>К мёду берут</h2><div class="tabs" id="tabs"></div><div class="grid" id="grid"></div>
+<p class="note">Продукты пчеловодства и кремы не являются лекарством. Мёд и продукты пчёл могут вызывать аллергию.</p></div></section>
+<section><div class="w"><div class="farm">
+<div class="pics"><img src="img/gamzat.webp" alt="Гамзат Михайлович показывает рамку с пчёлами"><img src="img/img4735.webp" alt="Ульи на пасеке в Казачьем Броде"></div>
+<div><h2>Гамзат Михайлович сам покажет, как живут пчёлы</h2><p class="lead">Пасека стоит в селе Казачий Брод под Сочи. Сюда приезжают семьями из разных городов, от Мурманской области до Владивостока. А потом заказывают мёд по почте.</p>
+<p style="margin-top:14px">Хотите в гости? Позвоните заранее: <a style="white-space:nowrap" href="tel:+79184099955"><b>8 918 409-99-55</b></a></p></div></div>
+<div class="rev">
+<blockquote>«Каждый год к Вам приезжаю, а радуюсь как в первый раз!»<cite>Полина, Москва</cite></blockquote>
+<blockquote>«Спасибо, что теперь все это великолепие можно получить по почте»<cite>Ольга, Североморск</cite></blockquote>
+<blockquote>«Вернулись домой и дегустируем меда! Детки просятся еще к Вам в гости»<cite>Татьяна, Самара</cite></blockquote>
+</div></div></section>
+<section class="how" id="how"><div class="w"><h2>Как заказать</h2><ol>
+<li><b>Соберите корзину</b>Или просто позвоните, заказ примут по телефону.</li>
+<li><b>Отправьте заказ</b>Сайт сам составит сообщение, останется нажать «Отправить».</li>
+<li><b>Узнайте сумму с доставкой</b>Вам ответят и назовут стоимость пересылки до оплаты.</li>
+<li><b>Оплатите и ждите посылку</b>Оплата переводом, отправка Почтой России.</li></ol></div></section>
+</main>
+<footer><div class="w"><div><p><a class="big" href="tel:+79184099955">8 918 409-99-55</a></p><p>Гамзат Михайлович Гусейнов</p><p><small>Черновик сайта для согласования. Цены наборов и подарки за сумму заказа предложены, их нужно утвердить.</small></p></div>
+<div><p><a href="https://wa.me/79184099955">WhatsApp</a></p><p><a href="https://t.me/Gamzat_sochi">Telegram</a></p><p><a href="mailto:gamzat-sochi@yandex.ru">gamzat-sochi@yandex.ru</a></p></div>
+<div><p>Сочи, село Казачий Брод,<br>ул. Краснофлотская, 9/1</p></div></div></footer>
+<button class="btn fab" id="fab" hidden></button>
+<dialog id="dlg" aria-label="Корзина"><div class="ct" id="ct"></div></dialog>
+<script>
+{
+const $=s=>document.querySelector(s), rub=n=>n.toLocaleString('ru-RU')+' ₽';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+/* ====== ЦЕНЫ: всё меняется здесь ====== */
+const BOX=190;                       // коробка, лента, открытка
+const GIFTS=[[1500,'мишка с мёдом 150 г'],[3000,'мишка 150 г и травяной чай']]; // подарок от суммы
+const H=[
+ {id:'akac',n:'Акациевый',s:'Акация',c:'#dcc558',d:'Светлый и нежный. Долго остаётся жидким, удобно к чаю и блинам.',p:{150:250,500:700,700:980,1500:2100}},
+ {id:'cvet',n:'Цветочный полевой',s:'Цветочный',c:'#eba512',d:'Мягкий, привычный вкус. В кашу, творог и просто на хлеб.',p:{150:150,500:450,700:630}},
+ {id:'lipa',n:'Липовый',s:'Липа',c:'#cf8a1c',d:'Душистый, с летним ароматом липы. Горный.',p:{150:150,500:450,700:630,1500:1350}},
+ {id:'kasht',n:'Каштаново-липовый',s:'Каштан',c:'#8a3514',d:'Насыщенный, с лёгкой горчинкой каштана. Для тех, кто не любит приторное.',p:{150:300,500:1000,700:1400,1500:3000}},
+ {id:'grech',n:'Гречишный',s:'Гречиха',c:'#43150c',d:'Тёмный, терпкий, с ярким вкусом. Хорош к творогу и сыру.',p:{150:150,500:450,700:630,1500:1350}}];
+const NOPIC={'cvet-700g':'cvet-500g','kasht-500g':'kasht-150g','kasht-700g':'kasht-1500g'};
+const hp=(id,w)=>'img/'+(NOPIC[id+'-'+w+'g']||id+'-'+w+'g')+'.webp', W=w=>w==1500?'1,5 кг':w+' г';
+const M=[
+ ['chaj','Чай травяной «На пасеке»','в холщовом мешочке',170,'chaj','tea'],
+ ['pylca','Пыльца цветочная','100 г',350,'pylca','tea'],
+ ['perga','Перга','100 г',650,'','tea'],
+ ['apitonus','Апитонус','Мёд с продуктами пчёл',1200,'apitonus','tea'],
+ ['krem35','Крем для лица до 35 лет','75 мл',350,'krem35','care'],
+ ['krem3545','Крем для лица 35–45 лет','75 мл',350,'','care'],
+ ['krem45','Крем для лица 45+','75 мл, с маточным молочком',350,'','care'],
+ ['syv','Сыворотка для лица','30 мл, с маточным молочком',350,'syvorotka','care'],
+ ['ruki','Крем для рук','Для сухой кожи',300,'','care'],
+ ['stopy','Крем для стоп','75 мл, с маслом лавра',350,'stopy','care'],
+ ['yad','Крем с пчелиным ядом','75 мл',350,'yad','care'],
+ ['sust','Мазь «Сусталав»','55 г, лавровый лист',300,'sustalav','care'],
+ ['prop','Прополис натуральный','20 г',250,'propolis','bee'],
+ ['sprej','Прополис-спрей','50 мл, на воде',200,'sprej','bee'],
+ ['ekstr','Водный экстракт прополиса','350 мл',700,'ekstrakt','bee'],
+ ['maz2','Прополисная мазь 2%','',150,'maz2','bee'],
+ ['maz20','Прополисная мазь 20%','',300,'','bee'],
+ ['molo','Маточное молочко','50 г',800,'molochko','bee'],
+ ['gomo','Трутневый гомогенат','В гранулах',800,'gomogenat','bee']];
+const mp=id=>M.find(m=>m[0]==id)[3], h=(id,w)=>H.find(x=>x.id==id).p[w];
+/* набор: кому, название, состав, картинки [файл, высота], сумма товаров, доплата за коробку или скидка */
+const SETS=[
+ ['fam','Всей семье','Медвежья семья',['5 мишек по 150 г, все пять сортов'],[['akac-150g',118],['kasht-150g',146],['cvet-150g',160],['grech-150g',146],['lipa-150g',118]],H.reduce((a,x)=>a+x.p[150],0),BOX],
+ ['mom','Ценителю мёда','Мама-медведица',['Большой мишка 500 г, каштан','3 малыша по 150 г: липа, гречиха, цветочный'],[['cvet-150g',116],['kasht-150g',186],['grech-150g',116],['lipa-150g',116]],h('kasht',500)+450,BOX],
+ ['tea','К чаю','Чаепитие на пасеке',['Мишка 500 г, акация','Мишка 500 г, липа','Травяной чай в мешочке'],[['akac-500g',178],['chaj',118],['lipa-500g',178]],h('akac',500)+h('lipa',500)+mp('chaj'),BOX],
+ ['her','Маме и бабушке','Мёд и забота',['Мишка 150 г, акация','Крем для лица, возраст на выбор','Сыворотка для лица','Крем для стоп'],[['krem35',172],['akac-150g',126],['syvorotka',130],['stopy',172]],h('akac',150)+350*3,BOX],
+ ['big','Большой подарок','Гостинец из Сочи',['Мишка 500 г, каштан','Мишка 500 г, акация','Мишка 500 г, липа','Пыльца и травяной чай'],[['pylca',126],['akac-500g',172],['kasht-150g',180],['lipa-500g',172],['chaj',98]],h('kasht',500)+h('akac',500)+h('lipa',500)+mp('pylca')+mp('chaj'),BOX],
+ ['win','Себе домой','Запас на зиму',['Липа 1,5 кг','Гречиха 1,5 кг','Акация 700 г','Без коробки, зато выгоднее'],[['lipa-1500g',240],['akac-700g',178],['grech-1500g',240]],h('lipa',1500)+h('grech',1500)+h('akac',700),-180]];
+/* ====== конец цен ====== */
+const KEY='gamzat-cart-1';let cart=[];
+try{cart=JSON.parse(localStorage.getItem(KEY))||[]}catch(e){}
+let done=null,opener=null;
+const form={name:'',phone:'',addr:'',card:'',note:''};
+const total=()=>cart.reduce((a,i)=>a+i.p*i.q,0);
+function save(){try{localStorage.setItem(KEY,JSON.stringify(cart))}catch(e){}
+ const n=cart.reduce((a,i)=>a+i.q,0);$('#cartBtn').textContent=n?'Корзина: '+n:'Корзина';$('#fab').hidden=!n;$('#fab').textContent='Оформить заказ, '+rub(total())}
+function add(k,n,s,p,box){const i=cart.find(x=>x.k==k);i?i.q++:cart.push({k,n,s,p,q:1,box:!!box});done=null;save();draw()}
+function open_(){done=null;draw();if(!$('#dlg').open)$('#dlg').showModal();$('#dlg').scrollTop=0}
+
+$('#row5').innerHTML=['akac','cvet','kasht','lipa','grech'].map(id=>{const x=H.find(y=>y.id==id);return `<a href="#h-${id}"><img src="${hp(id,150)}" alt="Мишка с мёдом: ${x.n}">${x.s}</a>`}).join('');
+$('#setsG').innerHTML=SETS.map(([id,who,n,li,im,sum,d])=>`<article class="set"><div class="box ${d<0?'no':''}"><span class="who">${who}</span>${im.map(([f,hh])=>`<img src="img/${f}.webp" style="height:${hh}px" alt="" loading="lazy">`).join('')}</div>
+<div class="b"><h3>${n}</h3><ul>${li.map(x=>`<li>${x}</li>`).join('')}</ul>${id=='her'?`<label>Крем для лица<select id="age"><option>до 35 лет</option><option>35–45 лет</option><option selected>45+</option></select></label>`:''}
+<div class="pay"><span><span class="price">${rub(sum+d)}</span>${d<0?`<s class="old">${rub(sum)}</s>`:''}</span><button class="btn" data-set="${id}">В корзину</button></div></div></article>`).join('');
+
+let size=5,mine=[];
+function make(){
+ $('#seg').innerHTML=[3,5].map(n=>`<button data-n="${n}" aria-pressed="${n==size}">${n} мишки${n==5?'':''}</button>`).join('').replace('5 мишки','5 мишек');
+ $('#pick').innerHTML=H.map(x=>`<button data-b="${x.id}" ${mine.length>=size?'disabled':''}><i style="background:${x.c}"></i>${x.n}<span>${rub(x.p[150])}</span><b aria-hidden="true">+</b></button>`).join('');
+ $('#slots').innerHTML=Array.from({length:size},(_,i)=>mine[i]?`<button data-x="${i}" aria-label="Убрать: ${H.find(x=>x.id==mine[i]).n}"><img src="${hp(mine[i],150)}" alt=""></button>`:'<button disabled aria-label="Свободное место"><span></span></button>').join('');
+ const left=size-mine.length,s=mine.reduce((a,id)=>a+h(id,150),0)+BOX;
+ $('#mkTxt').innerHTML=`<span class="price">${rub(s)}</span><br>${left?'с коробкой и открыткой':'Готово! Нажмите на мишку, чтобы убрать его'}`;
+ const b=$('#mkAdd');b.disabled=left>0;b.textContent=left?'Осталось выбрать: '+left:'В корзину'}
+$('#seg').onclick=e=>{const b=e.target.closest('[data-n]');if(b){size=+b.dataset.n;mine=mine.slice(0,size);make()}};
+$('#pick').onclick=e=>{const b=e.target.closest('[data-b]');if(b&&mine.length<size){const id=b.dataset.b;mine.push(id);make();$(`[data-b="${id}"]`).focus({preventScroll:true})}};
+$('#slots').onclick=e=>{const b=e.target.closest('[data-x]');if(b){mine.splice(+b.dataset.x,1);make()}};
+$('#mkAdd').onclick=()=>{const c={};mine.forEach(i=>c[i]=(c[i]||0)+1);const s=H.filter(x=>c[x.id]).map(x=>x.s.toLowerCase()+(c[x.id]>1?' ×'+c[x.id]:'')).join(', ');
+ add('my-'+size+s,`Своя коробка, ${size==3?'3 мишки':'5 мишек'}`,s,mine.reduce((a,id)=>a+h(id,150),0)+BOX,1);mine=[];make();open_()};
+
+const sel={};H.forEach(x=>sel[x.id]=500);
+function hc(x){const w=sel[x.id];return `<div class="ph"><img src="${hp(x.id,w)}" alt="${x.n} мёд, ${W(w)}"></div><div class="d"><div class="txt"><h3>${x.n}</h3><p>${x.d}</p></div><div class="sz">${Object.keys(x.p).map(k=>`<button data-w="${k}" aria-pressed="${k==w}">${k==150?'Мишка 150 г':k==500?'Мишка 500 г':W(k)}</button>`).join('')}</div></div><div class="r"><span class="price">${rub(x.p[w])}</span><button class="btn" data-h="1">В корзину</button></div>`}
+$('#honeyG').innerHTML=H.map(x=>`<article class="h" id="h-${x.id}" data-id="${x.id}">${hc(x)}</article>`).join('');
+$('#honeyG').onclick=e=>{const a=e.target.closest('.h');if(!a)return;const x=H.find(y=>y.id==a.dataset.id),b=e.target.closest('[data-w]');
+ if(b){sel[x.id]=+b.dataset.w;a.innerHTML=hc(x);a.querySelector(`[data-w="${sel[x.id]}"]`).focus({preventScroll:true})}
+ else if(e.target.closest('[data-h]')){add(x.id+sel[x.id],x.n+' мёд',W(sel[x.id]),x.p[sel[x.id]]);open_()}};
+
+const T=[['tea','К чаю'],['care','Кремы и уход'],['bee','Прополис и продукты пчёл']];let tab='tea';
+function grid(){$('#tabs').innerHTML=T.map(([k,n])=>`<button data-t="${k}" aria-pressed="${k==tab}">${n}</button>`).join('');
+ $('#grid').innerHTML=M.filter(m=>m[5]==tab).map(m=>`<article class="c"><div class="ph">${m[4]?`<img src="img/${m[4]}.webp" alt="${m[1]}">`:'<span class="none">Фото добавим</span>'}</div><h3>${m[1]}</h3><p>${m[2][0]?m[2][0].toUpperCase()+m[2].slice(1):""}</p><div class="pay"><span class="price">${rub(m[3])}</span><button class="btn" data-m="${m[0]}">В корзину</button></div></article>`).join('')}
+$('#tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(b){tab=b.dataset.t;grid();$(`[data-t="${tab}"]`).focus({preventScroll:true})}};
+const addM=id=>{const m=M.find(x=>x[0]==id);add(id,m[1],m[2],m[3])};
+$('#grid').onclick=e=>{const b=e.target.closest('[data-m]');if(b){addM(b.dataset.m);open_()}};
+$('#setsG').onclick=e=>{const b=e.target.closest('[data-set]');if(!b)return;const s=SETS.find(x=>x[0]==b.dataset.set),age=s[0]=='her'?$('#age').value:'';
+ add(s[0]+age,'Набор «'+s[2]+'»',age?'крем для лица '+age:'',s[5]+s[6],s[6]>0);open_()};
+
+const gift=()=>[...GIFTS].reverse().find(g=>total()>=g[0]);
+function msg(){const g=gift();return ['Здравствуйте, Гамзат Михайлович! Хочу заказать:','',...cart.map((i,n)=>`${n+1}. ${i.n}${i.s?' ('+i.s+')':''}, ${i.q} шт. = ${rub(i.p*i.q)}`),'',`Итого: ${rub(total())} без доставки`,g?`Подарок к заказу: ${g[1]}`:'',form.card&&cart.some(i=>i.box)?`Текст на открытку: ${form.card}`:'','',`Имя: ${form.name}`,`Телефон: ${form.phone}`,`Куда отправить: ${form.addr}`,form.note?`Комментарий: ${form.note}`:''].filter((l,i,a)=>l||(i&&a[i-1])).join('\n')}
+function draw(){const c=$('#ct'),t=total();
+ if(done){const u=encodeURIComponent(done);c.innerHTML=`<div class="top"><h2>Заказ готов</h2><button class="x" data-close>Закрыть</button></div><p>Осталось отправить его Гамзату Михайловичу. Выберите, где удобнее:</p><a class="btn" target="_blank" rel="noopener" href="https://wa.me/79184099955?text=${u}">Отправить в WhatsApp</a><a class="btn alt" target="_blank" rel="noopener" href="https://t.me/Gamzat_sochi?text=${u}">Отправить в Telegram</a><button class="btn alt" data-copy>Скопировать текст заказа</button><p>Или позвоните и продиктуйте: <a href="tel:+79184099955"><b>8 918 409-99-55</b></a></p><pre>${esc(done)}</pre><button class="x" data-back>Вернуться и поправить</button>`;return}
+ if(!cart.length){c.innerHTML='<div class="top"><h2>Корзина</h2><button class="x" data-close>Закрыть</button></div><p>Пока пусто. Начните с готового подарка или мишки с мёдом.</p><button class="btn" data-close>Выбрать мёд</button>';return}
+ const next=GIFTS.find(g=>t<g[0]),g=gift(),has=k=>cart.some(i=>i.k.startsWith(k));
+ const ups=['chaj','pylca','sprej','krem35'].filter(k=>!has(k)).slice(0,2),box=cart.some(i=>i.box);
+ c.innerHTML=`<div class="top"><h2>Корзина</h2><button class="x" data-close>Закрыть</button></div>
+ ${cart.map((i,n)=>`<div class="li"><div>${esc(i.n)}<small>${esc(i.s)}</small></div><strong>${rub(i.p*i.q)}</strong><div class="q"><button data-d="${n}" aria-label="Меньше">−</button><b>${i.q}</b><button data-u="${n}" aria-label="Больше">+</button></div></div>`).join('')}
+ <div class="gift">${g?`<b>Ваш подарок: ${g[1]}.</b><br>`:''}${next?`До подарка «${next[1]}» осталось <b>${rub(next[0]-t)}</b><div class="bar"><i style="width:${Math.round(t/next[0]*100)}%"></i></div>`:''}</div>
+ ${ups.length?`<div class="up"><b>Добавить к заказу</b>${ups.map(k=>{const m=M.find(x=>x[0]==k);return `<button data-a="${k}"><img src="img/${m[4]}.webp" alt=""><span>${m[1]}</span><b>+ ${rub(m[3])}</b></button>`}).join('')}</div>`:''}
+ <div class="tot"><span>Итого без доставки</span><span class="price">${rub(t)}</span></div>
+ <form id="f" novalidate>${box?`<label>Текст на открытку<textarea id="f-card" rows="2" placeholder="Можно оставить пустым">${esc(form.card)}</textarea></label>`:''}
+ <label>Как вас зовут<input id="f-name" autocomplete="name" value="${esc(form.name)}"></label><label>Телефон<input id="f-phone" type="tel" autocomplete="tel" value="${esc(form.phone)}"></label>
+ <label>Город, адрес и индекс<textarea id="f-addr" rows="2" autocomplete="street-address">${esc(form.addr)}</textarea></label><label>Комментарий<input id="f-note" value="${esc(form.note)}"></label>
+ <p class="err" id="err" role="alert" hidden></p><button class="btn">Составить заказ</button><p class="note" style="margin:0">Стоимость пересылки вам назовут до оплаты.</p></form>`}
+$('#ct').addEventListener('input',e=>{const k=e.target.id.slice(2);if(k in form)form[k]=e.target.value});
+$('#ct').addEventListener('submit',e=>{e.preventDefault();const m=!form.name.trim()?['name','Напишите, как вас зовут']:form.phone.replace(/\D/g,'').length<10?['phone','Проверьте телефон: нужно не меньше 10 цифр']:!form.addr.trim()?['addr','Напишите, куда отправить посылку']:0;
+ if(m){$('#err').textContent=m[1];$('#err').hidden=false;$('#f-'+m[0]).focus();return}done=msg();draw();$('#dlg').scrollTop=0});
+$('#ct').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if('close'in d)$('#dlg').close();else if('back'in d){done=null;draw()}
+ else if(d.u){cart[d.u].q++;save();draw()}else if(d.d){if(--cart[d.d].q<1)cart.splice(d.d,1);save();draw()}else if(d.a)addM(d.a);
+ else if('copy'in d)navigator.clipboard.writeText(done).then(()=>b.textContent='Скопировано',()=>b.textContent='Выделите текст ниже и скопируйте')});
+$('#dlg').addEventListener('click',e=>{if(e.target==$('#dlg'))$('#dlg').close()});
+$('#cartBtn').onclick=$('#fab').onclick=open_;
+make();grid();save();
+}
+</script>
+</body></html>
