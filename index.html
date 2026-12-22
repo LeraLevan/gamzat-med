@@ -35,6 +35,13 @@ nav{display:flex;gap:22px;margin-left:auto}nav a{text-decoration:none;font-weigh
 #cartBtn{min-height:48px;padding:8px 18px;white-space:nowrap}
 /* первый экран */
 .hero{background:linear-gradient(180deg,rgba(6,44,96,.58),rgba(6,44,96,.36) 34%,rgba(6,34,70,0) 62%),url(img/gory.webp) 50% 38%/cover #2f6ea8;color:#fff;padding-block:clamp(32px,4.4vw,62px) 0;overflow:hidden}
+.hero{position:relative}
+.fly{position:absolute;left:0;top:0;width:78px;z-index:3;pointer-events:none;visibility:hidden;filter:drop-shadow(0 5px 7px rgba(4,24,52,.4))}
+.fly svg{display:block;width:100%;overflow:visible}
+.fly .wing{transform-box:fill-box;transform-origin:50% 100%;animation:wing .11s linear infinite alternate}.fly .wing.b{animation-delay:-.06s}
+@keyframes wing{from{transform:scaleY(1)}to{transform:scaleY(.5)}}
+.dot{position:absolute;width:6px;height:6px;margin:-3px;border-radius:50%;background:#ffe08a;z-index:2;pointer-events:none;animation:dot 1.9s linear forwards}
+@keyframes dot{from{opacity:.95}to{opacity:0}}
 .hero h1,.hero p{text-shadow:0 2px 14px rgba(4,24,52,.55)}
 .hero .btn{background:var(--honey);color:var(--ink)}.hero .btn:hover{background:#ffd865}.hero .btn.alt{background:#fff;box-shadow:none}.hero .btn.alt:hover{background:var(--pale)}
 .hero .t{display:grid;grid-template-columns:1.25fr 1fr;gap:20px 48px;align-items:end}
@@ -147,6 +154,7 @@ pre{white-space:pre-wrap;font:16px/1.45 "Golos Text",Arial;background:var(--pale
 </div></header>
 <main id="top">
 <section class="hero">
+<div class="fly" id="fly" aria-hidden="true"><svg viewBox="0 0 80 60"><g fill="#fff" fill-opacity=".88" stroke="#bcd3e6" stroke-width="1.5"><ellipse class="wing b" cx="30" cy="15" rx="9" ry="14"/><ellipse class="wing" cx="43" cy="14" rx="11" ry="15"/></g><path d="M9 38 1 41l8 3z" fill="#2b1608"/><clipPath id="bb"><ellipse cx="34" cy="40" rx="27" ry="17"/></clipPath><g clip-path="url(#bb)"><path fill="#ffc62e" d="M0 20h70v40H0z"/><path fill="#2b1608" d="M14 20h8v40h-8zM30 20h8v40h-8z"/></g><circle cx="59" cy="37" r="14" fill="#ffd865"/><g fill="none" stroke="#2b1608" stroke-width="2.4" stroke-linecap="round"><path d="M58 24q1-9 8-11M65 25q3-7 10-7M61 43q4 4 8 0"/></g><circle cx="64" cy="35" r="2.6" fill="#2b1608"/><circle cx="56" cy="42" r="3" fill="#f59a6b" opacity=".7"/></svg></div>
 <div class="w t"><h1>Мёд с&nbsp;сочинских гор, за&nbsp;которым возвращаются годами</h1>
 <div><p>Липу, акацию и каштан Гамзат Гусейнов собирает в горах. Он пчеловод с опытом больше 30 лет. Отправим по России в баночках-мишках, можно сразу в подарочной коробке.</p>
 <div class="a"><a class="btn" href="#sets">Выбрать подарок</a><a class="btn alt" href="#honey">Мёд для дома</a></div></div></div>
@@ -301,5 +309,27 @@ $('#dlg').addEventListener('click',e=>{if(e.target==$('#dlg'))$('#dlg').close()}
 $('#cartBtn').onclick=$('#fab').onclick=open_;
 make();grid();save();
 }
+
+/* Пчёлка: один раз пролетает по первому экрану при открытии сайта */
+(()=>{
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ const bee=document.getElementById('fly'),box=bee.parentElement,W=box.clientWidth,H=box.clientHeight,small=W<700;
+ if(small)bee.style.width='58px';
+ const w=small?58:78,h=w*.75,p=document.createElementNS('http://www.w3.org/2000/svg','path');
+ const P=(x,y)=>(x*W).toFixed()+' '+(y*H).toFixed();
+ p.setAttribute('d',small?`M-70 ${(H*.76).toFixed()}C${P(.15,.66)} ${P(.35,.68)} ${P(.5,.75)}S${P(.84,.82)} ${P(.84,.73)}S${P(.5,.66)} ${P(.52,.73)}S${P(.85,.8)} ${W+80} ${(H*.66).toFixed()}`
+  :`M-90 ${(H*.6).toFixed()}C${P(.12,.3)} ${P(.3,.42)} ${P(.45,.56)}S${P(.74,.66)} ${P(.74,.42)}S${P(.52,.2)} ${P(.53,.42)}S${P(.82,.62)} ${W+100} ${(H*.1).toFixed()}`);
+ const L=p.getTotalLength(),T=small?6500:7500;let t=0,last=0,next=0,face=1;
+ const step=now=>{
+  t+=last?Math.min(now-last,100):0;last=now;
+  const d=L*t/T;if(d>=L){bee.remove();return}
+  const a=p.getPointAtLength(d),b=p.getPointAtLength(d+4),dx=b.x-a.x,y=a.y+Math.sin(t/170)*5;
+  if(Math.abs(dx)>.5)face=dx<0?-1:1;
+  const tilt=Math.max(-28,Math.min(28,Math.atan2(b.y-a.y,Math.abs(dx))*57.3))*face;
+  bee.style.transform=`translate(${a.x-w/2}px,${y-h/2}px) rotate(${tilt}deg) scaleX(${face})`;bee.style.visibility='visible';
+  if(d>next){next=d+24;const o=document.createElement('i');o.className='dot';o.style.left=a.x-face*w*.45+'px';o.style.top=y+h*.15+'px';o.onanimationend=()=>o.remove();box.append(o)}
+  requestAnimationFrame(step)};
+ setTimeout(()=>requestAnimationFrame(step),900);
+})();
 </script>
 </body></html>
