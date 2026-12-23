@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Мёд с сочинских гор, пасека Гамзата</title>
-<meta name="description" content="Мёд с сочинских гор с пасеки Гамзата Гусейнова: пять сортов в баночках-мишках, подарочные наборы, чай, пыльца и кремы. Отправка Почтой России.">
+<title>Настоящий мёд с сочинских гор, пасека Гамзата</title>
+<meta name="description" content="Мёд с сочинских гор с пасеки Гамзата Гусейнова: акация, липа, гречиха и цветочный, баночки-мишки, подарочные наборы, чай, пыльца и кремы. Отправка Почтой России.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="img/logo.webp">
 <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Nunito:wght@800;900&display=swap" rel="stylesheet">
@@ -47,7 +47,7 @@ nav{display:flex;gap:22px;margin-left:auto}nav a{text-decoration:none;font-weigh
 .hero .t{display:grid;grid-template-columns:1.25fr 1fr;gap:20px 48px;align-items:end}
 .hero p{font-size:20px;max-width:480px}
 .hero .a{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
-.row5{display:grid;grid-template-columns:repeat(5,1fr);align-items:end;margin-top:clamp(64px,9vw,128px);position:relative;padding-inline:max(10px,calc((100vw - 1160px)/2))}
+.row5{display:grid;grid-template-columns:repeat(4,1fr);align-items:end;margin-top:clamp(64px,9vw,128px);position:relative;padding-inline:max(10px,calc((100vw - 1160px)/2))}
 .row5::after{content:"";position:absolute;inset:auto 0 0;height:64px;background:#8c5a2b;border-top:9px solid #a9713a;z-index:0}
 .row5 a{position:relative;z-index:1;text-align:center;text-decoration:none;color:#fff;font-weight:600;padding-bottom:13px}
 .row5 img{filter:drop-shadow(0 8px 10px rgba(20,30,10,.45));margin:0 auto 15px;height:clamp(120px,24vw,310px);width:auto;object-fit:contain}
@@ -106,7 +106,6 @@ nav{display:flex;gap:22px;margin-left:auto}nav a{text-decoration:none;font-weigh
 /* пасека */
 .farm{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:center}
 .pics{display:grid;grid-template-columns:1fr 1.25fr;gap:14px}.pics img{height:400px;width:100%;object-fit:cover;border-radius:20px}
-.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px;padding-top:32px;border-top:1px solid var(--line)}
 blockquote{margin:0;font-size:19px}cite{display:block;font-style:normal;color:var(--soft);font-size:16px;margin-top:8px}
 .how{background:var(--honey)}
 .how ol{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
@@ -114,6 +113,28 @@ blockquote{margin:0;font-size:19px}cite{display:block;font-style:normal;color:va
 footer{background:var(--ink);color:#fff;padding-block:44px 100px}footer .w{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
 footer .big{font:900 28px Nunito,Arial;text-decoration:none;white-space:nowrap}footer small{color:#d2bfae;font-size:15px}
 footer p+p{margin-top:8px}
+/* дар природы */
+.dar{background:linear-gradient(90deg,rgba(43,18,4,.94) 30%,rgba(43,18,4,.72)),url(img/soty.webp) center/cover #3a1a06;color:#fff}
+.dar .w{display:grid;grid-template-columns:1fr 1.15fr;gap:36px 72px;align-items:center}
+.dt p{margin-top:18px;font-size:20px;max-width:34em}.dt h2{color:var(--honey)}
+.read{margin:0;display:grid}.read>div{padding:20px 0;border-top:1px solid rgba(255,214,120,.35)}.read>div:first-child{border:0}
+.read dt{font:900 25px/1.1 Nunito,Arial,sans-serif;margin-bottom:6px}.read dd{margin:0}
+.sw{display:flex;gap:6px;margin-top:14px!important}.sw span{flex:1;font-size:15px}.sw i{display:block;height:26px;border-radius:8px;margin-bottom:5px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.28)}
+/* проверка мёда */
+.check{background:var(--pale)}
+.tests{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:34px 40px}
+.tests svg{width:120px;display:block;margin-bottom:12px}.tests p{margin-top:6px;color:var(--soft)}
+.try{margin-top:44px;background:var(--green);color:#fff;border-radius:22px;padding:22px 32px;display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center}
+.try img{height:130px;width:auto}.try p{margin-top:6px}.try .btn{background:var(--honey);color:var(--ink)}.try .btn:hover{background:#ffd865}
+/* отзывы */
+.revs{background:var(--honey);overflow:hidden}.revs .lead,.revs .note{color:var(--ink)}
+.rh{display:flex;justify-content:space-between;align-items:end;gap:24px}.ar{display:flex;gap:10px}
+.ar button{width:58px;height:58px;border:0;border-radius:50%;background:var(--ink);color:#fff;font-size:25px;line-height:1}.ar button:disabled{opacity:.3;cursor:default}
+.car{list-style:none;margin:28px 0 0;display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;--e:max(20px,calc((100vw - 1160px)/2));padding:4px var(--e);scroll-padding-inline:var(--e)}.car::-webkit-scrollbar{display:none}
+.car li{flex:0 0 min(384px,82vw);scroll-snap-align:start;background:#fff;border-radius:22px;padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.car p{color:var(--soft);font-size:16.5px}.car b{color:var(--ink)}
+.prog{height:6px;border-radius:9px;background:rgba(43,22,8,.16);margin-top:24px;overflow:hidden}.prog i{display:block;height:100%;background:var(--ink);border-radius:9px}
+.recs{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 48px;margin-top:30px}.recs p{margin-top:8px;color:var(--soft)}
 /* корзина */
 dialog{border:0;padding:0;margin:0 0 0 auto;width:min(520px,100vw);max-width:none;height:100dvh;max-height:none;background:#fff;color:var(--ink)}
 dialog::backdrop{background:rgba(43,22,8,.55)}
@@ -134,13 +155,14 @@ form{display:grid;gap:14px}.err{color:var(--red);font-weight:600}
 pre{white-space:pre-wrap;font:16px/1.45 "Golos Text",Arial;background:var(--pale);border-radius:14px;padding:16px;margin:0;overflow-wrap:anywhere}
 .fab{display:none}
 [hidden]{display:none!important}
-@media(max-width:1000px){nav{display:none}.tel{margin-left:auto}.sets{grid-template-columns:1fr 1fr}.grid{grid-template-columns:repeat(3,1fr)}.farm,.mk{grid-template-columns:1fr;gap:30px}.mk>div:last-child{order:-1}.h{grid-template-columns:150px 1fr;gap:18px}.h .r{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center}.how ol{grid-template-columns:1fr 1fr}}
+@media(max-width:1000px){nav{display:none}.tel{margin-left:auto}.sets{grid-template-columns:1fr 1fr}.grid{grid-template-columns:repeat(3,1fr)}.farm,.mk,.dar .w{grid-template-columns:1fr;gap:30px}.mk>div:last-child{order:-1}.h{grid-template-columns:150px 1fr;gap:18px}.h .r{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center}.how ol,.tests{grid-template-columns:1fr 1fr}}
 @media(max-width:680px){header .w{min-height:64px;gap:10px;padding-inline:14px}.logo span{display:none}.hero .t,.best .w{grid-template-columns:1fr}.hero .a .btn{width:100%}
 .hero{background-position:50% 50%}.row5{padding-inline:4px;margin-top:96px}.row5 a{font-size:13.5px;line-height:1.15;padding-bottom:12px}.row5 img{height:112px;max-width:100%}.row5 a:nth-child(even) img{height:92px}.row5::after{height:58px}
-.sets,.rev,footer .w{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr;gap:12px}.c{padding:13px}.c .ph{height:130px}.c .pay{display:grid;gap:10px}.c .btn{width:100%}
+.sets,footer .w{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr;gap:12px}.c{padding:13px}.c .ph{height:130px}.c .pay{display:grid;gap:10px}.c .btn{width:100%}
 .h{padding:14px;grid-template-columns:92px 1fr;align-items:start}.h .ph{height:128px;padding:8px}.h .sz{grid-column:1/-1}.sz button{flex:1 1 40%}.h .d{display:contents}.h .txt{grid-column:2}.h p{margin-bottom:0}
 .slots{padding-inline:6px}.slots button{height:150px}.slots img{height:auto;max-height:150px;max-width:100%}.slots span{height:120px}.make .btn{width:100%}
-.pics img{height:270px}.how ol{grid-template-columns:1fr}
+.pics img{height:270px}.how ol,.recs{grid-template-columns:1fr}.tests{grid-template-columns:1fr;gap:22px}.tests li{display:grid;grid-template-columns:84px 1fr;column-gap:16px;align-items:start}.tests svg{width:84px;grid-row:1/3;margin:0}
+.try{grid-template-columns:76px 1fr;gap:16px;padding:20px}.try img{height:auto;width:100%}.try .btn{grid-column:1/-1}.ar{display:none}.dt p{font-size:18px}.car{gap:14px}.car li{padding:22px}
 .fab{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:15;box-shadow:0 6px 24px rgba(43,22,8,.35)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -148,19 +170,34 @@ pre{white-space:pre-wrap;font:16px/1.45 "Golos Text",Arial;background:var(--pale
 <body>
 <header><div class="w">
 <a class="logo" href="#top"><img src="img/logo.webp" alt="Гамзат Сочи"><span>Пасека Гамзата<br>в Сочи</span></a>
-<nav><a href="#sets">Подарки</a><a href="#honey">Мёд</a><a href="#more">Чай, пыльца, кремы</a><a href="#how">Доставка</a></nav>
+<nav><a href="#honey">Мёд</a><a href="#check">Как выбрать</a><a href="#sets">Подарки</a><a href="#reviews">Отзывы</a><a href="#how">Доставка</a></nav>
 <a class="tel" href="tel:+79184099955">8 918 409-99-55</a>
 <button class="btn" id="cartBtn">Корзина</button>
 </div></header>
 <main id="top">
 <section class="hero">
 <div class="fly" id="fly" aria-hidden="true"><svg viewBox="0 0 80 60"><g fill="#fff" fill-opacity=".88" stroke="#bcd3e6" stroke-width="1.5"><ellipse class="wing b" cx="30" cy="15" rx="9" ry="14"/><ellipse class="wing" cx="43" cy="14" rx="11" ry="15"/></g><path d="M9 38 1 41l8 3z" fill="#2b1608"/><clipPath id="bb"><ellipse cx="34" cy="40" rx="27" ry="17"/></clipPath><g clip-path="url(#bb)"><path fill="#ffc62e" d="M0 20h70v40H0z"/><path fill="#2b1608" d="M14 20h8v40h-8zM30 20h8v40h-8z"/></g><circle cx="59" cy="37" r="14" fill="#ffd865"/><g fill="none" stroke="#2b1608" stroke-width="2.4" stroke-linecap="round"><path d="M58 24q1-9 8-11M65 25q3-7 10-7M61 43q4 4 8 0"/></g><circle cx="64" cy="35" r="2.6" fill="#2b1608"/><circle cx="56" cy="42" r="3" fill="#f59a6b" opacity=".7"/></svg></div>
-<div class="w t"><h1>Мёд с&nbsp;сочинских гор, за&nbsp;которым возвращаются годами</h1>
-<div><p>Липу, акацию и каштан Гамзат Гусейнов собирает в горах. Он пчеловод с опытом больше 30 лет. Отправим по России в баночках-мишках, можно сразу в подарочной коробке.</p>
-<div class="a"><a class="btn" href="#sets">Выбрать подарок</a><a class="btn alt" href="#honey">Мёд для дома</a></div></div></div>
+<div class="w t"><h1>Настоящий мёд с&nbsp;сочинских гор, который греет душу и&nbsp;тело</h1>
+<div><p>Чистый и натуральный. Гамзат Михайлович Гусейнов собирает его с любовью на юге России и отправляет по всей стране.</p>
+<div class="a"><a class="btn" href="#honey">Выбрать мёд</a><a class="btn alt" href="#sets">Собрать подарок</a></div></div></div>
 <div class="row5" id="row5"></div>
 </section>
-<section class="best"><div class="w"><blockquote>«Самый лучший мёд из всех, что я пробовала!»</blockquote><p><b>Нина</b>, впервые попробовала его в 2006 году и теперь заказывает почтой</p></div></section>
+<section class="best"><div class="w"><blockquote>«Самый лучший мёд из всех, что я пробовала!»</blockquote><p><b>Нина</b>, впервые попробовала его в 2006 году и обрадовалась, что теперь мёд приходит почтой. <a href="#reviews">Читать все отзывы</a></p></div></section>
+<section class="dar" id="dar"><div class="w"><div class="dt"><h2>Мёд — уникальный дар природы</h2>
+<p>Люди ценят его уже тысячи лет. Пчёлы собирают нектар по капле, с цветка на цветок, и в каждой ложке остаётся лето: цветущая липа, белая акация, полевые травы.</p>
+<p>Поэтому двух одинаковых сортов не бывает. Вот о чём расскажет баночка, если присмотреться.</p></div>
+<dl class="read">
+<div><dt>Цвет</dt><dd>Его даёт цветок, с которого взят нектар. Акация светлая, как солома, гречиха почти чёрная. Весенний мёд светлее осеннего.</dd><dd class="sw" id="sw" aria-hidden="true"></dd></div>
+<div><dt>Аромат</dt><dd>Рождается в самом цветке, а раскрывается, пока мёд зреет в сотах. Липу узнают с закрытыми глазами.</dd></div>
+<div><dt>Густота</dt><dd>Свежий мёд течёт, потом густеет и садится. Акация остаётся жидкой дольше всех. Это естественно, качество от этого не меняется.</dd></div>
+</dl></div></section>
+<section id="honey"><div class="w"><h2>Четыре сорта, четыре характера</h2><p class="lead">Два горных и два полевых. Нажмите на вес, чтобы увидеть цену.</p><div class="honey" id="honeyG"></div>
+<p class="note">Сколько есть в день: взрослому 1–2 столовые ложки, ребёнку вдвое меньше. Детям до года мёд не дают.</p></div></section>
+<section class="check" id="check"><div class="w"><h2>Как узнать хороший мёд</h2>
+<p class="lead">Мёд часто разбавляют сахарным сиропом. Эти проверки можно сделать дома, на своей кухне. Точный ответ даёт лаборатория, но многое видно и так.</p>
+<ul class="tests"><li><svg viewBox="0 0 120 84" aria-hidden="true" fill="none" stroke="#2b1608" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 30h54"/><ellipse cx="84" cy="30" rx="23" ry="11" fill="#ffc62e"/><path d="M98 52a22 14 0 0 1-40 6m0 0 1 10m-1-10 10-1"/></svg><h3>Покрутите ложку</h3><p>Возьмите полную ложку и быстро поверните её несколько раз. Хороший мёд навернётся на неё и не стечёт.</p></li><li><svg viewBox="0 0 120 84" aria-hidden="true" fill="none" stroke="#2b1608" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14h40"/><ellipse cx="66" cy="14" rx="20" ry="8" fill="#ffc62e"/><path d="M66 22v30" stroke="#ffc62e" stroke-width="9"/><path d="M36 74c4-10 18-8 20-16 2-7 18-7 20 0 2 8 16 6 20 16z" fill="#ffc62e"/></svg><h3>Посмотрите, как он льётся</h3><p>Настоящий тянется лентой и ложится горкой. На поверхности появляются пузырьки.</p></li><li><svg viewBox="0 0 120 84" aria-hidden="true" fill="none" stroke="#2b1608" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M26 34c-10-4-6-20 8-20h50c14 0 18 16 8 20v26H26z" fill="#e9b872"/><path d="M14 56c14 8 78 8 92 0v8c0 10-92 10-92 0z" fill="#ffc62e"/></svg><h3>Опустите кусочек хлеба</h3><p>Через 8–10 минут в хорошем мёде хлеб затвердеет. Если размок, в мёде лишняя вода.</p></li><li><svg viewBox="0 0 120 84" aria-hidden="true" fill="none" stroke="#2b1608" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M38 10h44l-5 62H43z" fill="#fff"/><path d="M40 30h40l-3 42H43z" fill="#ffe9ad"/><path d="M50 44c5-4 9 4 14 0s6-2 8-1M50 56c5-4 9 4 14 0"/></svg><h3>Растворите в воде</h3><p>Одна часть мёда на две части воды. Раствор слегка мутный, с радужными переливами, а осадка на дне нет.</p></li><li><svg viewBox="0 0 120 84" aria-hidden="true" fill="none" stroke="#2b1608" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M60 6c8 12 12 17 12 24a12 12 0 0 1-24 0c0-7 4-12 12-24z" fill="#8a3514"/><path d="M28 58c10-6 54-6 64 0v6c0 14-64 14-64 0z" fill="#ffe9ad"/></svg><h3>Капните йод</h3><p>Несколько капель в тот же раствор. Посинел? Значит, добавили крахмал или муку.</p></li><li><svg viewBox="0 0 120 84" aria-hidden="true" fill="none" stroke="#2b1608" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M40 22h40v44a8 8 0 0 1-8 8H48a8 8 0 0 1-8-8z" fill="#ffe9ad"/><path d="M36 10h48v12H36z" fill="#ffc62e"/><path d="m50 40 5 5-5 5-5-5zM68 34l5 5-5 5-5-5zM64 54l5 5-5 5-5-5z" fill="#fff" stroke-width="2.4"/></svg><h3>Засахарился? Всё хорошо</h3><p>Со временем садится почти любой натуральный мёд. Это естественно и на качество не влияет.</p></li></ul>
+<div class="try"><img src="img/lipa-150g.webp" alt="Мишка с липовым мёдом, 150 г"><div><h3>Начните с нашего</h3><p>Возьмите маленького мишку с липовым мёдом и проверьте его всеми способами.</p></div><button class="btn" id="tryB"></button></div>
+</div></section>
 <section id="sets"><div class="w"><h2>Готовые подарки</h2>
 <p class="lead">Уже подобраны и упакованы. Внутри коробки открытка: напишите свои слова при заказе.</p>
 <div class="sets" id="setsG"></div>
@@ -169,18 +206,21 @@ pre{white-space:pre-wrap;font:16px/1.45 "Golos Text",Arial;background:var(--pale
 <p class="lead">Выберите коробку и нажимайте на сорта. Мишки по 150 г встанут на свои места.</p>
 <div class="mk"><div><div class="seg" id="seg"></div><div class="pick" id="pick"></div></div>
 <div><div class="slots" id="slots"></div><div class="sum"><span id="mkTxt" aria-live="polite"></span><button class="btn" id="mkAdd"></button></div></div></div></div></section>
-<section id="honey"><div class="w"><h2>Мёд для дома</h2><p class="lead">Нажмите на вес, чтобы увидеть цену.</p><div class="honey" id="honeyG"></div></div></section>
+<section id="farm"><div class="w"><div class="farm">
+<div class="pics"><img src="img/gamzat.webp" alt="Гамзат Михайлович показывает рамку с пчёлами" loading="lazy"><img src="img/ulji.webp" alt="Ульи на пасеке, рядом цветут тюльпаны" loading="lazy"></div>
+<div><h2>Качество мёда зависит прежде всего от порядочности пчеловода</h2><p class="lead">Поэтому Гамзат Михайлович ничего не прячет. Он сам показывает гостям рамку с пчёлами, рассказывает про мёд и угощает чаем.</p>
+<p style="margin-top:14px">Пасека стоит в селе Казачий Брод под Сочи. Хотите в гости? Позвоните заранее: <a style="white-space:nowrap" href="tel:+79184099955"><b>8 918 409-99-55</b></a></p></div></div></div></section>
+<section class="revs" id="reviews"><div class="w"><div class="rh"><div><h2>Один раз попробовали и заказывают годами</h2><p class="lead">Пишут из Мурманской области, Владивостока, Омска и даже из Филадельфии.</p></div>
+<div class="ar"><button id="rp" aria-label="Предыдущие отзывы">←</button><button id="rn" aria-label="Следующие отзывы">→</button></div></div></div>
+<ul class="car" id="car" tabindex="0" aria-label="Отзывы покупателей, листайте вправо"><li><blockquote>У вас самый лучший мёд из всех, что я пробовала! Наивкуснейший! Первый раз пробовала в 2006 году и очень обрадовалась, что теперь этот мёд можно заказать с доставкой по почте. Обязательно ещё закажу!</blockquote><p><b>Нина</b></p></li><li><blockquote>У нас уже какой день почти −30, а тут ваша посылочка: солнечный, ароматный, вкуснейший мёд из самого Сочи! Спасибо, что вы есть!</blockquote><p><b>Ирина Круглова</b><br>Мончегорск, Мурманская область</p></li><li><blockquote>Каждый год к вам приезжаю, а радуюсь как в первый раз! Спасибо огромное за энергетику, чудный мёд!</blockquote><p><b>Полина</b><br>Москва</p></li><li><blockquote>За свои 53 года сколько мёда съела, и каждый по-своему был как бальзам на душу. Но мёд, который готовит чародей Гамзат Михайлович, превосходит всё и вся!</blockquote><p><b>Наталья Ивановна Загоровская</b><br>Комсомольск-на-Амуре</p></li><li><blockquote>Приезжаем к вам с 2007 года. Просто влюблены в ваши рассказы про мёд! А уж о качестве продуктов можно только петь песни. И спасибо, что теперь всё это великолепие можно получить по почте.</blockquote><p><b>Ольга</b><br>Североморск</p></li><li><blockquote>На пасеке не была, а вот мёд заказываю регулярно и друзей угощаю. Все в восторге! Огромное спасибо с Крайнего Севера!</blockquote><p><b>Ирина Юрьевна Котова</b><br>Крайний Север</p></li><li><blockquote>Я ваш гость постоянный и надеюсь, приеду девятый раз. Спасибо за ваш чудесный мёд.</blockquote><p><b>Марина</b><br>Москва</p></li><li><blockquote>Только что вернулись домой и дегустируем меда! Детки просятся ещё к вам в гости!</blockquote><p><b>Татьяна, Игорёк, Олег и Илья</b><br>Самара</p></li><li><blockquote>В 2013 году уже четвёртый раз побывал в гостях у пасечника. Хозяйство заметно выросло, посещение стало ещё интересней. Меда, рыбка и шашлык отличные.</blockquote><p><b>Владислав Владимирович</b><br>Владивосток</p></li><li><blockquote>Когда оказались в этом чудесном домике с лавандой и хурмой, было ощущение, что время остановилось и забот нет. Спасибо за гостеприимство и, конечно, за самый вкусный мёд.</blockquote><p><b>Юлия Цоциашвили</b></p></li><li><blockquote>Мы получили вашу посылку на Крайний Север в целости и сохранности. Огромное спасибо!</blockquote><p><b>Семья Чеснейшиных</b><br>Крайний Север</p></li><li><blockquote>Очень качественная продукция, пробовали прополис! Огромное удовольствие от общения с Гамзатом. Всем рекомендуем!</blockquote><p><b>Дмитрий и Мартин</b></p></li><li><blockquote>Получили море удовольствия и восторга: и от красоты природы, и от гостеприимства хозяев! Рады будем приехать на пасеку вновь!</blockquote><p><b>Наталья Павловна Ванюкова</b><br>Гай, Оренбургская область</p></li><li><blockquote>Приехали с мужем с Южного Сахалина. Огромное удовольствие получили от посещения такого замечательного человека, умельца с большой буквы. Останется в памяти на долгие годы.</blockquote><p><b>Надежда Петровна и Михаил Михайлович</b><br>Сахалин</p></li><li><blockquote>Спасибо за чудесный мёд и ароматный чай. Очень надеюсь, что когда-нибудь опять посещу вашу пасеку. Вы супер!</blockquote><p><b>Маргарита и Дмитрий</b><br>Новосибирск</p></li><li><blockquote>Восхищены! Огромное спасибо за приём, мёд и всё остальное. Привет из Омска!</blockquote><p><b>Адмирал и К.</b><br>Омск</p></li><li><blockquote>Ваше пчелиное государство — подарок природы, плюс коллектив, любящий своё дело. Пчёлам привет!</blockquote><p><b>Валентина</b><br>Москва</p></li><li><blockquote>Столько положительных эмоций получила, посетив вашу пасеку! Желаю вам всегда оставаться таким энергичным!</blockquote><p><b>А. Фасахова</b><br>Астрахань</p></li><li><blockquote>Надеюсь, приеду четвёртый раз. Огромное спасибо за приём, мёд и всё остальное.</blockquote><p><b>Дарья</b><br>Мурманск</p></li><li><blockquote>День, который мы провели у вас, останется в памяти на долгие годы. Такие дни незабываемы.</blockquote><p><b>Тамерлан</b><br>Владикавказ</p></li><li><blockquote>Самый большой привет вам, Гамзат Михайлович, с Владивостока, от всех пасек Приморья!</blockquote><p><b>Анна и Владимир</b><br>Владивосток</p></li><li><blockquote>Гамзат! Вы творец, искусник, волшебник. Спасибо, что вы есть.</blockquote><p><b>Работники Ленинградской атомной станции</b></p></li><li><blockquote>Я с нетерпением жду лета, чтобы снова приехать к вам. Много любви и удачи вам из-за океана!</blockquote><p><b>Наташа Скафиди</b><br>Филадельфия, США</p></li><li><blockquote>Было так всё вкусно, замечательно! Надеемся, не раз вы будете радовать нас своими интересными рассказами.</blockquote><p><b>Маргарита и Григорий</b><br>Сочи</p></li></ul>
+<div class="w"><div class="prog" aria-hidden="true"><i id="rb"></i></div><p class="note">Отзывы с сайта Гамзата Михайловича. Мы исправили опечатки и сократили длинные.</p></div></section>
 <section class="more" id="more"><div class="w"><h2>К мёду берут</h2><div class="tabs" id="tabs"></div><div class="grid" id="grid"></div>
 <p class="note">Продукты пчеловодства и кремы не являются лекарством. Мёд и продукты пчёл могут вызывать аллергию.</p></div></section>
-<section><div class="w"><div class="farm">
-<div class="pics"><img src="img/gamzat.webp" alt="Гамзат Михайлович показывает рамку с пчёлами"><img src="img/img4735.webp" alt="Ульи на пасеке в Казачьем Броде"></div>
-<div><h2>Гамзат Михайлович сам покажет, как живут пчёлы</h2><p class="lead">Пасека стоит в селе Казачий Брод под Сочи. Сюда приезжают семьями из разных городов, от Мурманской области до Владивостока. А потом заказывают мёд по почте.</p>
-<p style="margin-top:14px">Хотите в гости? Позвоните заранее: <a style="white-space:nowrap" href="tel:+79184099955"><b>8 918 409-99-55</b></a></p></div></div>
-<div class="rev">
-<blockquote>«Каждый год к Вам приезжаю, а радуюсь как в первый раз!»<cite>Полина, Москва</cite></blockquote>
-<blockquote>«Спасибо, что теперь все это великолепие можно получить по почте»<cite>Ольга, Североморск</cite></blockquote>
-<blockquote>«Вернулись домой и дегустируем меда! Детки просятся еще к Вам в гости»<cite>Татьяна, Самара</cite></blockquote>
-</div></div></section>
+<section id="rec"><div class="w"><h2>Мёд для красоты</h2><p class="lead">Простые домашние маски, которыми делится Гамзат Михайлович.</p>
+<div class="recs"><div><h3>Творожная</h3><p>3 чайные ложки протёртого творога смешайте с 1 чайной ложкой мёда. Нанесите на лицо, через 20–25 минут смойте тёплой водой.</p></div>
+<div><h3>Молочная</h3><p>Смешайте мёд и молоко поровну. Нанесите на 10–15 минут, потом смойте тёплой водой.</p></div>
+<div><h3>С пыльцой</h3><p>Разотрите 1 чайную ложку густого мёда, половину чайной ложки пыльцы и 1 чайную ложку сметаны. Делайте 1–2 раза в неделю.</p></div></div>
+<p class="note">Мёд и пыльца могут вызвать аллергию. Сначала попробуйте на запястье.</p></div></section>
 <section class="how" id="how"><div class="w"><h2>Как заказать</h2><ol>
 <li><b>Соберите корзину</b>Или просто позвоните, заказ примут по телефону.</li>
 <li><b>Отправьте заказ</b>Сайт сам составит сообщение, останется нажать «Отправить».</li>
@@ -199,24 +239,22 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 /* ====== ЦЕНЫ: всё меняется здесь ====== */
 const BOX=190;                       // коробка, лента, открытка
 const GIFTS=[[1500,'мишка с мёдом 150 г'],[3000,'мишка 150 г и травяной чай']]; // подарок от суммы
-const H=[
- {id:'akac',n:'Акациевый',s:'Акация',c:'#dcc558',d:'Светлый и нежный. Долго остаётся жидким, удобно к чаю и блинам.',p:{150:250,500:700,700:980,1500:2100}},
- {id:'cvet',n:'Цветочный полевой',s:'Цветочный',c:'#eba512',d:'Мягкий, привычный вкус. В кашу, творог и просто на хлеб.',p:{150:150,500:450,700:630}},
- {id:'lipa',n:'Липовый',s:'Липа',c:'#cf8a1c',d:'Душистый, с летним ароматом липы. Горный.',p:{150:150,500:450,700:630,1500:1350}},
- {id:'kasht',n:'Каштаново-липовый',s:'Каштан',c:'#8a3514',d:'Насыщенный, с лёгкой горчинкой каштана. Для тех, кто не любит приторное.',p:{150:300,500:1000,700:1400,1500:3000}},
- {id:'grech',n:'Гречишный',s:'Гречиха',c:'#43150c',d:'Тёмный, терпкий, с ярким вкусом. Хорош к творогу и сыру.',p:{150:150,500:450,700:630,1500:1350}}];
-const NOPIC={'cvet-700g':'cvet-500g','kasht-500g':'kasht-150g','kasht-700g':'kasht-1500g'};
-const hp=(id,w)=>'img/'+(NOPIC[id+'-'+w+'g']||id+'-'+w+'g')+'.webp', W=w=>w==1500?'1,5 кг':w+' г';
+const H=[   // каштанового сейчас нет на сайте Гамзата (проверено 24.12.2026), поэтому убран
+ {id:'akac',n:'Акациевый',s:'Акация',c:'#dcc558',d:'Горный. Светлый и нежный, долго остаётся жидким. Хорош к чаю и блинам.',p:{150:250,500:750,700:1050,1400:2100}},
+ {id:'lipa',n:'Липовый',s:'Липа',c:'#cf8a1c',d:'Горный. Душистый, с ароматом цветущей липы. Тот самый вкус из детства.',p:{150:150,500:450,700:630,1400:1250}},
+ {id:'cvet',n:'Цветочный полевой',s:'Цветочный',c:'#eba512',d:'Полевой. Мягкий, привычный. В кашу, в творог и просто на хлеб.',p:{150:150,500:450,700:630,1400:1250}},
+ {id:'grech',n:'Гречишный',s:'Гречиха',c:'#43150c',d:'Полевой. Тёмный, терпкий, с ярким вкусом. Попробуйте с сыром.',p:{150:150,500:450,700:630,1400:1250}}];
+const hp=(id,w)=>'img/'+id+'-'+(w==1400?1500:w)+'g.webp', W=w=>w==1400?'1,4 кг':w+' г';
 const M=[
  ['chaj','Чай травяной «На пасеке»','в холщовом мешочке',170,'chaj','tea'],
  ['pylca','Пыльца цветочная','100 г',350,'pylca','tea'],
- ['perga','Перга','100 г',650,'','tea'],
+ ['perga','Перга','100 г',650,'perga','tea'],
  ['apitonus','Апитонус','Мёд с продуктами пчёл',1200,'apitonus','tea'],
  ['krem35','Крем для лица до 35 лет','75 мл',350,'krem35','care'],
- ['krem3545','Крем для лица 35–45 лет','75 мл',350,'','care'],
- ['krem45','Крем для лица 45+','75 мл, с маточным молочком',350,'','care'],
+ ['krem3545','Крем для лица 35–45 лет','75 мл, с трутневым гомогенатом',350,'krem3545','care'],
+ ['krem45','Крем для лица 45+','75 мл, с маточным молочком',350,'krem45','care'],
  ['syv','Сыворотка для лица','30 мл, с маточным молочком',350,'syvorotka','care'],
- ['ruki','Крем для рук','Для сухой кожи',300,'','care'],
+ ['ruki','Крем для рук','Для сухой кожи',300,'ruki','care'],
  ['stopy','Крем для стоп','75 мл, с маслом лавра',350,'stopy','care'],
  ['yad','Крем с пчелиным ядом','75 мл',350,'yad','care'],
  ['sust','Мазь «Сусталав»','55 г, лавровый лист',300,'sustalav','care'],
@@ -224,20 +262,20 @@ const M=[
  ['sprej','Прополис-спрей','50 мл, на воде',200,'sprej','bee'],
  ['ekstr','Водный экстракт прополиса','350 мл',700,'ekstrakt','bee'],
  ['maz2','Прополисная мазь 2%','',150,'maz2','bee'],
- ['maz20','Прополисная мазь 20%','',300,'','bee'],
+ ['maz20','Прополисная мазь 20%','',300,'maz20','bee'],
  ['molo','Маточное молочко','50 г',800,'molochko','bee'],
  ['gomo','Трутневый гомогенат','В гранулах',800,'gomogenat','bee']];
 const mp=id=>M.find(m=>m[0]==id)[3], h=(id,w)=>H.find(x=>x.id==id).p[w];
 /* набор: кому, название, состав, картинки [файл, высота], сумма товаров, доплата за коробку или скидка */
 const SETS=[
- ['fam','Всей семье','Медвежья семья',['5 мишек по 150 г, все пять сортов'],[['akac-150g',118],['kasht-150g',146],['cvet-150g',160],['grech-150g',146],['lipa-150g',118]],H.reduce((a,x)=>a+x.p[150],0),BOX],
- ['mom','Ценителю мёда','Мама-медведица',['Большой мишка 500 г, каштан','3 малыша по 150 г: липа, гречиха, цветочный'],[['cvet-150g',116],['kasht-150g',186],['grech-150g',116],['lipa-150g',116]],h('kasht',500)+450,BOX],
+ ['fam','Всей семье','Медвежья семья',['4 мишки по 150 г, все четыре сорта'],[['akac-150g',128],['lipa-150g',160],['grech-150g',160],['cvet-150g',128]],H.reduce((a,x)=>a+x.p[150],0),BOX],
+ ['mom','Ценителю мёда','Мама-медведица',['Большой мишка 500 г, акация','3 малыша по 150 г: липа, гречиха, цветочный'],[['cvet-150g',116],['akac-500g',190],['grech-150g',116],['lipa-150g',116]],h('akac',500)+450,BOX],
+ ['her','Маме и бабушке','Мёд и забота',['Мишка 150 г, акация','Крем для лица, возраст на выбор','Сыворотка для лица','Крем для стоп'],[['krem45',172],['akac-150g',126],['syvorotka',130],['stopy',172]],h('akac',150)+350*3,BOX],
  ['tea','К чаю','Чаепитие на пасеке',['Мишка 500 г, акация','Мишка 500 г, липа','Травяной чай в мешочке'],[['akac-500g',178],['chaj',118],['lipa-500g',178]],h('akac',500)+h('lipa',500)+mp('chaj'),BOX],
- ['her','Маме и бабушке','Мёд и забота',['Мишка 150 г, акация','Крем для лица, возраст на выбор','Сыворотка для лица','Крем для стоп'],[['krem35',172],['akac-150g',126],['syvorotka',130],['stopy',172]],h('akac',150)+350*3,BOX],
- ['big','Большой подарок','Гостинец из Сочи',['Мишка 500 г, каштан','Мишка 500 г, акация','Мишка 500 г, липа','Пыльца и травяной чай'],[['pylca',126],['akac-500g',172],['kasht-150g',180],['lipa-500g',172],['chaj',98]],h('kasht',500)+h('akac',500)+h('lipa',500)+mp('pylca')+mp('chaj'),BOX],
- ['win','Себе домой','Запас на зиму',['Липа 1,5 кг','Гречиха 1,5 кг','Акация 700 г','Без коробки, зато выгоднее'],[['lipa-1500g',240],['akac-700g',178],['grech-1500g',240]],h('lipa',1500)+h('grech',1500)+h('akac',700),-180]];
+ ['big','Большой подарок','Гостинец из Сочи',['4 больших мишки по 500 г, все сорта','Пыльца и травяной чай'],[['akac-500g',150],['grech-500g',178],['chaj',92],['lipa-500g',178],['cvet-500g',150]],H.reduce((a,x)=>a+x.p[500],0)+mp('pylca')+mp('chaj'),BOX],
+ ['win','Себе домой','Запас на зиму',['Липа 1,4 кг','Гречиха 1,4 кг','Акация 700 г','Без коробки, зато выгоднее'],[['lipa-1500g',240],['akac-700g',178],['grech-1500g',240]],h('lipa',1400)+h('grech',1400)+h('akac',700),-180]];
 /* ====== конец цен ====== */
-const KEY='gamzat-cart-1';let cart=[];
+const KEY='gamzat-cart-2';let cart=[];
 try{cart=JSON.parse(localStorage.getItem(KEY))||[]}catch(e){}
 let done=null,opener=null;
 const form={name:'',phone:'',addr:'',card:'',note:''};
@@ -247,7 +285,7 @@ function save(){try{localStorage.setItem(KEY,JSON.stringify(cart))}catch(e){}
 function add(k,n,s,p,box){const i=cart.find(x=>x.k==k);i?i.q++:cart.push({k,n,s,p,q:1,box:!!box});done=null;save();draw()}
 function open_(){done=null;draw();if(!$('#dlg').open)$('#dlg').showModal();$('#dlg').scrollTop=0}
 
-$('#row5').innerHTML=['akac','cvet','kasht','lipa','grech'].map(id=>{const x=H.find(y=>y.id==id);return `<a href="#h-${id}"><img src="${hp(id,150)}" alt="Мишка с мёдом: ${x.n}">${x.s}</a>`}).join('');
+$('#row5').innerHTML=['akac','cvet','lipa','grech'].map(id=>{const x=H.find(y=>y.id==id);return `<a href="#h-${id}"><img src="${hp(id,150)}" alt="Мишка с мёдом: ${x.n}">${x.s}</a>`}).join('');
 $('#setsG').innerHTML=SETS.map(([id,who,n,li,im,sum,d])=>`<article class="set"><div class="box ${d<0?'no':''}"><span class="who">${who}</span>${im.map(([f,hh])=>`<img src="img/${f}.webp" style="height:${hh}px" alt="" loading="lazy">`).join('')}</div>
 <div class="b"><h3>${n}</h3><ul>${li.map(x=>`<li>${x}</li>`).join('')}</ul>${id=='her'?`<label>Крем для лица<select id="age"><option>до 35 лет</option><option>35–45 лет</option><option selected>45+</option></select></label>`:''}
 <div class="pay"><span><span class="price">${rub(sum+d)}</span>${d<0?`<s class="old">${rub(sum)}</s>`:''}</span><button class="btn" data-set="${id}">В корзину</button></div></div></article>`).join('');
@@ -308,6 +346,13 @@ $('#ct').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
 $('#dlg').addEventListener('click',e=>{if(e.target==$('#dlg'))$('#dlg').close()});
 $('#cartBtn').onclick=$('#fab').onclick=open_;
 make();grid();save();
+$('#sw').innerHTML=['akac','cvet','lipa','grech'].map(id=>{const x=H.find(y=>y.id==id);return `<span><i style="background:${x.c}"></i>${x.s}</span>`}).join('');
+$('#tryB').textContent='Взять на пробу, '+rub(h('lipa',150));
+$('#tryB').onclick=()=>{add('lipa150','Липовый мёд',W(150),h('lipa',150));open_()};
+/* отзывы */
+const car=$('#car'),step=d=>car.scrollBy({left:d*Math.max(car.firstElementChild.offsetWidth+20,car.clientWidth*.7),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+const pos=()=>{const m=car.scrollWidth-car.clientWidth,x=car.scrollLeft,v=car.clientWidth/car.scrollWidth*100;$('#rp').disabled=x<4;$('#rn').disabled=x>m-4;$('#rb').style.cssText=`width:${v}%;margin-left:${m>0?x/m*(100-v):0}%`};
+$('#rp').onclick=()=>step(-1);$('#rn').onclick=()=>step(1);car.addEventListener('scroll',pos,{passive:true});addEventListener('resize',pos);pos();
 }
 
 /* Пчёлка: один раз пролетает по первому экрану при открытии сайта */
