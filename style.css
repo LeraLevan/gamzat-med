@@ -221,3 +221,4 @@ header nav a,.logo span{white-space:nowrap}@media(min-width:1181px){header .w{ga
 @media(max-width:680px){.tabs{margin-top:32px}.tabs>label{flex:1;text-align:center;padding-inline:10px}.pls{grid-template-columns:1fr;gap:12px}.pls>div{padding:20px}.pls h3{font-size:22px}}
 .tabs{position:relative}.tabs>input{width:1px;height:1px;margin:0;padding:0}
 .solo{margin-top:48px;scroll-margin-top:100px}.solo .note{margin-top:16px}.c .pz{align-self:flex-start;margin:10px 0 14px;font-size:15px;line-height:1.3}section:not(.more)>.w>.grid .c .pz{background:#fff}section:not(.more)>.w>.grid .c .pz:hover{background:var(--honey)}
+.pls>div:last-child:nth-child(odd){grid-column:1/-1}
