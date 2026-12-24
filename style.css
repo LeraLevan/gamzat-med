@@ -205,3 +205,7 @@ body.lock{overflow:hidden}
 .tiles{grid-template-columns:1fr 1fr;gap:12px}.tiles>a{padding:14px}.tiles>a:first-child{grid-column:1/-1}.ti{height:100px}.ti img{height:88px}.ti img:nth-child(2){height:100px}.tiles b{font-size:18px}
 .two,.rl{grid-template-columns:1fr}.pbox .box{width:100%;transform:none}.buy .btn{flex:1}.pimg{height:300px;padding:22px}.c h3{font-size:17.5px}.row5 a{font-size:12.5px}
 }
+
+footer .w.fn{display:block;margin-top:26px;color:#d2bfae;font-size:15px}
+
+header nav a,.logo span{white-space:nowrap}@media(min-width:1181px){header .w{gap:16px}header nav{gap:17px}header nav a{font-size:17px}}
