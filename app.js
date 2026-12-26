@@ -70,6 +70,7 @@ save();
 /* отзывы */
 if($('#car')){const car=$('#car'),step=d=>car.scrollBy({left:d*Math.max(car.firstElementChild.offsetWidth+20,car.clientWidth*.7),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 const pos=()=>{const m=car.scrollWidth-car.clientWidth,x=car.scrollLeft,v=car.clientWidth/car.scrollWidth*100;$('#rp').disabled=x<4;$('#rn').disabled=x>m-4;$('#rb').style.cssText=`width:${v}%;margin-left:${m>0?x/m*(100-v):0}%`};
+document.querySelector('.rg').onclick=e=>{const b=e.target.closest('[data-go]');if(b){const l=car.querySelector(`[data-g=${b.dataset.go}]`);car.scrollTo({left:l.offsetLeft-car.firstElementChild.offsetLeft,behavior:'smooth'})}};
 $('#rp').onclick=()=>step(-1);$('#rn').onclick=()=>step(1);car.addEventListener('scroll',pos,{passive:true});addEventListener('resize',pos);pos()}
 }
 /* Пчёлка: один раз пролетает по первому экрану при открытии сайта */
